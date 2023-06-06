@@ -1,0 +1,54 @@
+p {
+  font-family: Roboto;
+ margin-top: 0px;
+ margin-bottom: 0px;
+}
+
+.video-title {
+  
+  font-weight: bold;
+  font-size: 18px;
+  width: 280px;
+  line-height: 24px;
+  margin-bottom: 3px;
+}
+
+.video-stats {
+  font-family: Arial;
+  font-size: 14px;
+  color: #606060;
+  margin-top: 0px;  
+  margin-bottom: 16px;
+}
+
+.video-author {
+  color: #606060;
+  font-size: 14px;
+  margin-top: 0px;
+  margin-bottom: 16px;
+}
+
+.video-bio {
+  font-family: Arial;
+  font-size: 14px;
+  color: #606060;
+  margin-bottom: 0px;
+  margin-top: 0px;
+  width: 280px;
+  line-height: 20px;
+margin-bottom: 100px;
+}
+
+.apple-banner {
+  margin-bottom: 50px;
+  font-size: 14px;
+  text-align: center;
+  color: white;
+  background-color: #e34140;
+  padding: 16px; 
+}
+
+.span:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
