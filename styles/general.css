@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 80px 24px 40px 96px; /* room for the fixed header and sidebar */
+  font-family: Roboto, Arial, sans-serif;
+  color: rgb(15, 15, 15);
+}
+
+h2,
+p {
+  margin: 0;
+}
+
+button {
+  cursor: pointer;
+}
